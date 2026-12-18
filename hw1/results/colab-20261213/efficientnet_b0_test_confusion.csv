@@ -1,0 +1,11 @@
+true_class,AnnualCrop,Forest,HerbaceousVegetation,Highway,Industrial,Pasture,PermanentCrop,Residential,River,SeaLake
+AnnualCrop,279,0,0,2,0,4,10,0,3,2
+Forest,0,298,1,0,0,0,0,0,0,1
+HerbaceousVegetation,0,7,289,0,0,1,3,0,0,0
+Highway,0,0,0,237,5,0,0,1,7,0
+Industrial,0,0,0,0,248,1,0,1,0,0
+Pasture,1,5,4,0,0,184,3,0,0,3
+PermanentCrop,5,1,8,0,3,0,230,2,1,0
+Residential,0,0,1,0,7,0,0,292,0,0
+River,1,0,0,4,0,0,1,0,244,0
+SeaLake,0,1,2,0,0,0,0,0,2,295

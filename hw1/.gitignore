@@ -1,0 +1,11 @@
+# EuroSAT is downloaded by the notebook. Keep only the split manifest.
+/data/*
+!/data/split_manifest.csv
+
+# Local training outputs and checkpoints.
+/runs/
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+~$*.docx

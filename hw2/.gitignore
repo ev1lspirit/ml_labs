@@ -1,0 +1,9 @@
+/.venv/
+/data/
+/results/synthetic_*.csv
+/results_run.log
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+~$*.docx

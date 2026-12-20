@@ -1,0 +1,7 @@
+# Версии из окружения эксперимента (Python 3.13).
+certifi==2026.11.20
+crowd-kit==1.4.2
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+pytest==9.2.0

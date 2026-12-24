@@ -1,0 +1,136 @@
+{
+  "reference": "authored",
+  "selection": "first four sorted IDs per label in test",
+  "ids": [
+    "te01",
+    "te02",
+    "te03",
+    "te04",
+    "te05",
+    "te06",
+    "te07",
+    "te08",
+    "te09",
+    "te10",
+    "te11",
+    "te12",
+    "te13",
+    "te14",
+    "te15",
+    "te16",
+    "te17",
+    "te18",
+    "te19",
+    "te20"
+  ],
+  "series": {
+    "test__en_compact": {
+      "model": "gemini-4-hydrogen",
+      "correct": 20,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "invalid_or_missing": 0,
+      "attempts": 20,
+      "http_ok": 20,
+      "usage_count": 20,
+      "http_429": 0,
+      "http_5xx": 0,
+      "request_p50_s": 2.8970645,
+      "request_p95_s": 4.59912025,
+      "input_tokens": 4386,
+      "output_tokens": 48,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    },
+    "model-test20__comparison_compact": {
+      "model": "gpt-6.2-sol",
+      "correct": 20,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "invalid_or_missing": 0,
+      "attempts": 20,
+      "http_ok": 20,
+      "usage_count": 20,
+      "http_429": 0,
+      "http_5xx": 0,
+      "request_p50_s": 1.453572,
+      "request_p95_s": 1.6589215000000002,
+      "input_tokens": 4462,
+      "output_tokens": 108,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    },
+    "model-test20__luna_compact": {
+      "model": "gpt-6-luna",
+      "correct": 20,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "invalid_or_missing": 0,
+      "seconds": 361.352153,
+      "attempts": 20,
+      "http_ok": 20,
+      "usage_count": 20,
+      "http_429": 0,
+      "http_5xx": 0,
+      "request_p50_s": 5.219824,
+      "request_p95_s": 7.58285295,
+      "input_tokens": 4462,
+      "output_tokens": 639,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    },
+    "model-test20__gigachat_compact": {
+      "model": "gigachat-4",
+      "correct": 19,
+      "accuracy": 0.95,
+      "macro_f1": 0.9492063492063492,
+      "invalid_or_missing": 0,
+      "seconds": 357.090277,
+      "attempts": 20,
+      "http_ok": 20,
+      "usage_count": 20,
+      "http_429": 0,
+      "http_5xx": 0,
+      "request_p50_s": 2.2421025,
+      "request_p95_s": 3.3967514,
+      "input_tokens": 4217,
+      "output_tokens": 30,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    }
+  },
+  "luna_paired_comparisons": {
+    "test__en_compact": {
+      "delta_correct": 0,
+      "delta_accuracy_pp": 0.0,
+      "bootstrap_low_pp": 0.0,
+      "bootstrap_high_pp": 0.0
+    },
+    "model-test20__comparison_compact": {
+      "delta_correct": 0,
+      "delta_accuracy_pp": 0.0,
+      "bootstrap_low_pp": 0.0,
+      "bootstrap_high_pp": 0.0
+    }
+  },
+  "gigachat_paired_comparisons": {
+    "test__en_compact": {
+      "delta_correct": -1,
+      "delta_accuracy_pp": -5.0,
+      "bootstrap_low_pp": -15.0,
+      "bootstrap_high_pp": 0.0
+    },
+    "model-test20__comparison_compact": {
+      "delta_correct": -1,
+      "delta_accuracy_pp": -5.0,
+      "bootstrap_low_pp": -15.0,
+      "bootstrap_high_pp": 0.0
+    },
+    "model-test20__luna_compact": {
+      "delta_correct": -1,
+      "delta_accuracy_pp": -5.0,
+      "bootstrap_low_pp": -15.0,
+      "bootstrap_high_pp": 0.0
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fingerprint": "07f8f3205b5021db454fedd024dc887a47d5f497c859220d84cf016e3189cc9e",
+  "reflection_model": "gemini-4-hydrogen",
+  "pilot": true,
+  "validation_ids": [
+    "dv03",
+    "dv01",
+    "dv05",
+    "dv02",
+    "dv04"
+  ],
+  "metric_budget": 16,
+  "status": "incomplete",
+  "reason": "GEPA завершилась без успешного рефлексивного ответа.",
+  "seconds": 241.15041,
+  "evals": 11,
+  "reflection_calls": 1,
+  "reflection_successes": 0,
+  "first_attempt": 147,
+  "last_attempt": 160
+}

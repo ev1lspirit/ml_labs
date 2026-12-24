@@ -1,0 +1,176 @@
+{
+  "name": "model-test20__luna_compact",
+  "variant": "luna_compact",
+  "model": "gpt-6-luna",
+  "fingerprint": "7b21ee9a68501d2deb41756bee52af3f6e6df531f49fa078dfba86ac01f2b565",
+  "prompt_fingerprint": "933022e820cc8625e5b27258947ac5887ebb0f2ddca48d8dd9786c0ac752bc86",
+  "started_utc": "2026-12-24T10:21:45.542522+00:00",
+  "seconds": 361.352153,
+  "interval_s": 18.0,
+  "first_attempt": 399,
+  "last_attempt": 418,
+  "expected": 20,
+  "complete": true,
+  "predictions": [
+    {
+      "id": "te20",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te06",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te15",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te05",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te10",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te14",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te16",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te19",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te07",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te13",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te18",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te11",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te02",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te12",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te03",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te17",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te08",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te09",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te01",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te04",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    }
+  ]
+}

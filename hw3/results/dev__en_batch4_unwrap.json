@@ -1,0 +1,176 @@
+{
+  "name": "dev__en_batch4_unwrap",
+  "variant": "en_batch4_unwrap",
+  "model": "gemini-4-hydrogen",
+  "fingerprint": "07f8f3205b5021db454fedd024dc887a47d5f497c859220d84cf016e3189cc9e",
+  "prompt_fingerprint": "c7e693b3478b6e2612dedc2c63ade72d2a12f4642652df5f29ea0b9b353d5727",
+  "started_utc": "2026-12-20T16:18:20.798681+00:00",
+  "seconds": 99.135928,
+  "interval_s": 18.0,
+  "first_attempt": 42,
+  "last_attempt": 47,
+  "expected": 20,
+  "complete": true,
+  "predictions": [
+    {
+      "id": "dv20",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv06",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv15",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv05",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv10",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv14",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv16",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv19",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv07",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv13",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv18",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv11",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv02",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv12",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv03",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv17",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv08",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv09",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv01",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv04",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    }
+  ]
+}

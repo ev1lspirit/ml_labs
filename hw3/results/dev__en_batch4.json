@@ -1,0 +1,156 @@
+{
+  "name": "dev__en_batch4",
+  "variant": "en_batch4",
+  "model": "gemini-4-hydrogen",
+  "fingerprint": "07f8f3205b5021db454fedd024dc887a47d5f497c859220d84cf016e3189cc9e",
+  "prompt_fingerprint": "c7e693b3478b6e2612dedc2c63ade72d2a12f4642652df5f29ea0b9b353d5727",
+  "started_utc": "2026-12-20T16:10:57.213706+00:00",
+  "seconds": 119.662186,
+  "interval_s": 18.0,
+  "first_attempt": 35,
+  "last_attempt": 41,
+  "expected": 20,
+  "complete": true,
+  "predictions": [
+    {
+      "id": "dv20",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv06",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv15",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv05",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv10",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv14",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv16",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv19",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv07",
+      "reference": "PAYMENT",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv13",
+      "reference": "RETURN",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv18",
+      "reference": "RETURN",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv11",
+      "reference": "PRODUCT",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv02",
+      "reference": "PRODUCT",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv12",
+      "reference": "PAYMENT",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv03",
+      "reference": "DELIVERY",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv17",
+      "reference": "PAYMENT",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv08",
+      "reference": "OTHER",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv09",
+      "reference": "DELIVERY",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv01",
+      "reference": "PAYMENT",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv04",
+      "reference": "OTHER",
+      "predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    }
+  ]
+}

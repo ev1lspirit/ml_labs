@@ -1,0 +1,2 @@
+{"model": "gigachat-4", "http": 403, "served_id": null, "has_text": false, "said_ok": false, "usage": null, "retry_after_s": null, "seconds": 0.999, "utc": "2026-12-20T15:51:08.088906+00:00"}
+{"model": "gemini-4-hydrogen", "http": 200, "served_id": "gemini-4-hydrogen", "has_text": true, "said_ok": true, "usage": {"input_tokens": 14, "output_tokens": 2, "cache_read_input_tokens": 0, "cache_creation_input_tokens": 0}, "retry_after_s": null, "seconds": 3.487, "utc": "2026-12-20T15:51:09.994044+00:00"}

@@ -1,0 +1,28 @@
+{
+  "gepa_eval": {
+    "attempts": 56,
+    "http_ok": 50,
+    "usage_count": 50,
+    "http_429": 2,
+    "http_5xx": 0,
+    "request_p50_s": 3.108535,
+    "request_p95_s": 4.2771178,
+    "input_tokens": 11403,
+    "output_tokens": 121,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "gepa_reflection": {
+    "attempts": 4,
+    "http_ok": 2,
+    "usage_count": 2,
+    "http_429": 0,
+    "http_5xx": 0,
+    "request_p50_s": 3.646313,
+    "request_p95_s": 3.7775204,
+    "input_tokens": 784,
+    "output_tokens": 236,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  }
+}

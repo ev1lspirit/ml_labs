@@ -1,0 +1,336 @@
+{
+  "name": "test__en_explain",
+  "variant": "en_explain",
+  "model": "gemini-4-hydrogen",
+  "fingerprint": "07f8f3205b5021db454fedd024dc887a47d5f497c859220d84cf016e3189cc9e",
+  "prompt_fingerprint": "3cc306aa791ae37b0af1b01bde4f2a416f5ed7aabf99dc19daf167f7c2b44db4",
+  "started_utc": "2026-12-24T07:37:38.413704+00:00",
+  "seconds": 704.958449,
+  "interval_s": 18.0,
+  "first_attempt": 226,
+  "last_attempt": 265,
+  "expected": 40,
+  "complete": true,
+  "predictions": [
+    {
+      "id": "te10",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te04",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te11",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te37",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te26",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te25",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te31",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te12",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te05",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te33",
+      "reference": "DELIVERY",
+      "predicted": null,
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te22",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te29",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te24",
+      "reference": "DELIVERY",
+      "predicted": null,
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te19",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te13",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te35",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te36",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te27",
+      "reference": "DELIVERY",
+      "predicted": null,
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te14",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te23",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te21",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te32",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te38",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te30",
+      "reference": "OTHER",
+      "predicted": null,
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te20",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te17",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te40",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te34",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te03",
+      "reference": "PAYMENT",
+      "predicted": null,
+      "strict_predicted": null,
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te01",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te39",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te28",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te06",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te07",
+      "reference": "RETURN",
+      "predicted": "RETURN",
+      "strict_predicted": "RETURN",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te09",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te15",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "strict_predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te16",
+      "reference": "DELIVERY",
+      "predicted": "DELIVERY",
+      "strict_predicted": "DELIVERY",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te18",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te02",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "strict_predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "te08",
+      "reference": "PAYMENT",
+      "predicted": "PAYMENT",
+      "strict_predicted": "PAYMENT",
+      "http": 200,
+      "stop": "end_turn"
+    }
+  ]
+}

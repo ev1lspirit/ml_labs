@@ -1,0 +1,29 @@
+{
+  "name": "window__late",
+  "variant": "en_compact",
+  "model": "gemini-4-hydrogen",
+  "fingerprint": "07f8f3205b5021db454fedd024dc887a47d5f497c859220d84cf016e3189cc9e",
+  "prompt_fingerprint": "933022e820cc8625e5b27258947ac5887ebb0f2ddca48d8dd9786c0ac752bc86",
+  "started_utc": "2026-12-20T15:56:16.221558+00:00",
+  "seconds": 14.918999,
+  "first_attempt": 5,
+  "last_attempt": 8,
+  "expected": 20,
+  "complete": false,
+  "predictions": [
+    {
+      "id": "dv20",
+      "reference": "OTHER",
+      "predicted": "OTHER",
+      "http": 200,
+      "stop": "end_turn"
+    },
+    {
+      "id": "dv06",
+      "reference": "PRODUCT",
+      "predicted": "PRODUCT",
+      "http": 200,
+      "stop": "end_turn"
+    }
+  ]
+}

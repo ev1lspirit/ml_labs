@@ -1,0 +1,5 @@
+factor,before,after,delta_correct,delta_accuracy_pp,bootstrap_low_pp,bootstrap_high_pp,delta_macro_f1_pp,delta_seconds,delta_input_tokens,delta_output_tokens
+English,ru_explain,en_explain,3,7.5,-7.5,22.5,4.8058608058608066,-0.3534339999999929,,
+Ponytail-inspired,en_explain,en_pony,2,5.0,-10.0,17.5,1.9487179487179374,0.08165400000007139,960,-8
+Compact,en_explain,en_compact,5,12.5,2.5,22.5,7.282051282051272,0.04631300000005467,-280,-1176
+Batch 4 with JSON normalization,en_compact,en_batch4_unwrap,0,0.0,0.0,0.0,0.0,-539.975105,-5366,362

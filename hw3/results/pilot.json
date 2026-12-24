@@ -1,0 +1,32 @@
+{
+  "gemini-4-hydrogen": {
+    "ok": true,
+    "status": 200,
+    "transport_code": 0,
+    "served_model": "gemini-4-hydrogen",
+    "stop": "end_turn",
+    "usage": {
+      "input_tokens": 217,
+      "output_tokens": 3,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    },
+    "seconds": 4.863813,
+    "label": "DELIVERY"
+  },
+  "gpt-6.2-sol": {
+    "ok": true,
+    "status": 200,
+    "transport_code": 0,
+    "served_model": "gpt-6.2-sol",
+    "stop": "end_turn",
+    "usage": {
+      "input_tokens": 222,
+      "output_tokens": 6,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    },
+    "seconds": 3.188962,
+    "label": "DELIVERY"
+  }
+}

@@ -1,0 +1,12 @@
+stage,model,http,reply_ok,input_tokens,output_tokens,cache_read_input_tokens,seconds,started_utc
+smoke,deepseek-v4.1-flash,400,false,,,,0.761403,2026-12-20T15:41:10.816354+00:00
+smoke,deepseek-v4-pro,403,false,,,,0.608936,2026-12-20T15:41:11.579807+00:00
+availability,claude-sonnet-5-5,429,false,,,,1.885,
+availability,gpt-6.2-sol,200,true,28,5,0,2.386,2026-12-20T15:47:47.244562+00:00
+availability,gemini-4-argon,503,false,,,,3.107,2026-12-20T15:47:50.527685+00:00
+availability,minimax-m3,400,false,,,,0.874,2026-12-20T15:47:54.535437+00:00
+availability,longcat-2.0,400,false,,,,1.010,2026-12-20T15:47:56.310155+00:00
+availability,grok-4.7,200,true,107,1179,1152,14.036,2026-12-20T15:47:58.220812+00:00
+availability,gigachat-4,403,false,,,,0.838,2026-12-20T15:48:13.152445+00:00
+availability,gigachat-4,403,false,,,,0.999,2026-12-20T15:51:08.088906+00:00
+availability,gemini-4-hydrogen,200,true,14,2,0,3.487,2026-12-20T15:51:09.994044+00:00
